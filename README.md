@@ -18,20 +18,13 @@ Specialized in **TypeScript, Python, React & Node.js** | Building intelligent sy
 ## 🛠️ Tech Stack
 
 ### Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+`TypeScript` `Python` `JavaScript`
 
 ### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+`React` `Next.js` `Tailwind CSS`
 
 ### Backend & Tools
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+`Node.js` `Docker` `AWS` `Git` `MongoDB`
 
 ---
 
@@ -53,14 +46,6 @@ Specialized in **TypeScript, Python, React & Node.js** | Building intelligent sy
 - - ⚡ Designing **scalable microservices** that handle millions of requests
   - - 🎯 Creating end-to-end solutions merging AI with intuitive UX
     - - 📊 Leveraging data analytics and ML to drive business decisions
-      -
-      - ---
-      -
-      - ## 📊 GitHub Stats
-      -
-      - ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GOD-OF-CODES&show_icons=true&theme=dark&hide_border=true)
-      -
-      - ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GOD-OF-CODES&layout=compact&theme=dark&hide_border=true)
       -
       - ---
       -
